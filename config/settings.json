@@ -1,0 +1,9 @@
+{
+    "work_minutes": 15,
+    "break_seconds": 30,
+    "postpone_minutes": 5,
+    "warning_seconds_before": 60,
+    "overlay_bg_color": "#0a0a1a",
+    "overlay_text_color": "#e0e8ff",
+    "overlay_accent_color": "#4a90e2"
+}
